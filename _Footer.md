@@ -11,7 +11,7 @@ Después de la interesante noticia sobre sesgos en machine learning de mis compa
 
 ***
 
-Utilizamos ROS (Robot O y S) para encender el corazón del duckiebot y luego nos fuimos a break, en donde están muy cerca de descubrir mi página de memes!!!!! pero solo un par saben que yo soy 
+Utilizamos ROS (Robot O y S) para encender el corazón del duckiebot y luego nos fuimos a break, en donde están muy cerca de descubrir cuál es mi página de memes!!!!! pero solo un par saben que yo soy 
 
 
 ***
