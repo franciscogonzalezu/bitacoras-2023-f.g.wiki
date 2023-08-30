@@ -7,13 +7,14 @@ Comenzando el día se puede ver que la furia del dios patuno está siendo desemb
 
 ***
 
-Después de la interesante noticia sobre sesgos en machine learning de mis compañeros del grupo que es más grande, estamos aprendiendo una de las mas grandes habilidades dentro de la empresa, duckiebotñol, con lo cual podremos comunicarnos finalmente con nuestro duckiebot Patricio MCQueen. Entonces por medio de ethernet conectamos el auto con un notebook para poder hablarle a través de la consola, con esto logramos verificar que el duckiebot puede usar las ruedas, un gran avance para nuestro objetivo. 
+Después de la interesante noticia sobre sesgos en machine learning de mis compañeros del grupo que es más grande, estuvimos aprendiendo una de las mas grandes habilidades dentro de la empresa, duckiebotñol, con lo cual podremos comunicarnos finalmente con nuestro duckiebot Patricio MCQueen. Esta cátedra fue más interactiva porque necesitamos aplicar lo que se mostraba en proyección a la par que nuestros compañeros. 
 
 ***
 
+Entonces por medio de ethernet conectamos el auto con un notebook para poder hablarle a través de la consola, con esto logramos verificar que el duckiebot puede usar las ruedas, un gran avance para nuestro objetivo. 
 Utilizamos ROS (Robot O y S) para encender el corazón del duckiebot y luego nos fuimos a break, en donde están muy cerca de descubrir cuál es mi página de memes!!!!! pero solo un par saben que yo soy 
 
 
 ***
 
-Por último tuvimos complicaciones porque Pato MCQueen no se conectaba a internet, y lo de clonar el repositorio a la terminal tampoco resultó.
+Por último tuvimos complicaciones porque Pato MCQueen no se conectaba a internet, y lo de clonar el repositorio a la terminal tampoco resultó, por lo que nos queda eso pendiente 
