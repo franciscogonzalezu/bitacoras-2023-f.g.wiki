@@ -18,3 +18,8 @@ Utilizamos ROS (Robot O y S) para encender el corazón del duckiebot y luego nos
 ***
 
 Por último tuvimos complicaciones porque Pato MCQueen no se conectaba a internet, y lo de clonar el repositorio a la terminal tampoco resultó, por lo que nos queda eso pendiente, también, la conexión con el duckiebot se cortaba a ratos, tal vez sea por el cable de ethernet, pero no estamos seguros. 
+
+
+***
+
+NO HAY MEME ADMIN TIENE QUE SALVAR TERMODINAMICA 
