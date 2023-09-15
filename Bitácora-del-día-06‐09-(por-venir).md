@@ -19,4 +19,5 @@ Con esto aprendimos los conceptos fundamentales de Image Processing y Computer V
 ***
 
 NO HAY MEME ADMIN SE HA PUESTO AL DIA CON CAA Y ELECTRO (SAPONE ME VA A RAJAR NO TENGO NINGUNA DUDA AYUDA ESTO NO ES UN MEME) 
-![AYUDA](https://tenor.com/view/guts-berserk-guts-eclipse-berserk-eclipse-gif-27638678)
+
+![image](https://github.com/franciscogonzalezu/bitacoras-2023-f.g/assets/140219655/6305b088-b867-4969-b680-bc36258f0470)
