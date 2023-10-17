@@ -11,4 +11,4 @@ Comenzando la capacitación, hicimos el fork y pull del github como se nos indic
 
 ***
 
-Ahora se abre un nuevo arco como equipo porque se nos asignó a nosotros tres el proyecto del duckieTesla y para ello, nos juntamos con nuestros mentores (Nacho y Pachon) 
+Ahora se abre un nuevo arco como equipo porque se nos asignó a nosotros tres el proyecto del duckieTesla y para ello, nos juntamos con nuestros mentores (Nacho y Pachon). Para ello nos organizamos como grupo e hicimos el primer intento de carta Gantt. Como propuesto quedó revisar como usar Docker y ver la documentación del Duckietown training experience.
